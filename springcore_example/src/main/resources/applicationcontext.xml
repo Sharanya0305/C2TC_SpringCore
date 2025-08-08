@@ -5,12 +5,12 @@
         http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
 	
 	<bean id="student1" class="com.tnsif.springcore_example.Student">
-		<property name="name" value="Sharanya">
+		<property name="name" value="Maha">
 		</property>
 	</bean>
 	
 	<bean id="student2" class="com.tnsif.springcore_example.Student">
-		<property name="name" value="ABC">
+		<property name="name" value="Lakshmi">
 		</property>
 	</bean>
 	
